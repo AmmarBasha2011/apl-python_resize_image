@@ -2,7 +2,7 @@
   "name": "python_resize_image",
   "package": "python-resize-image",
   "version": "1.0.0",
-  "title": "مكتبة python_resize_image — مكتبة resizeimage للغة APL للغة APL",
+  "title": "مكتبة python_resize_image للغة APL",
   "description": "مكتبة resizeimage للغة APL. كلمات عربية للغة APL تلف حزمة resizeimage.",
   "entry": "python_resize_image_funcs.py",
   "license": "PSF-2.0",
